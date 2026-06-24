@@ -78,6 +78,10 @@ Master prompt used to:
 * Generate Lumos PRDs
 * Build frontend prototypes
 
+There are 2 prompts available -
+1. The High Quality Version - Run time is 20-25 minutes
+2. The Quick Version - Run time is 5-7 minutes
+
 ---
 
 # Supported Project Types
