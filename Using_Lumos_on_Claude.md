@@ -1,8 +1,6 @@
 # Using Lumos on Claude
 
-Lumos is a **framework**, not an app — it's a PRD template plus a master prompt that turns a Business PRD into a reviewable interactive prototype. It's tool-agnostic, so running it on Claude works the same way as running it on Codex or Cursor: you supply the same three inputs, Claude does the analysis and generation.
-
-This guide covers how to run Lumos specifically on Claude, and what's different from the Codex workflow.
+This guide covers how to run Lumos specifically on Claude.
 
 ---
 
@@ -58,7 +56,7 @@ Claude will:
 
 ## Step 4 — Answer clarification questions
 
-Same as the Codex flow — Claude may ask about things like default filter states, what happens on empty results, or how a metric should be labeled. Answer what you can; for anything you're unsure of, it's fine to say "make a reasonable assumption and flag it" — Claude will note it explicitly rather than silently guessing.
+Claude may ask about things like default filter states, what happens on empty results, or how a metric should be labeled. Answer what you can; for anything you're unsure of, it's fine to say "make a reasonable assumption and flag it" — Claude will note it explicitly rather than silently guessing.
 
 ## Step 5 — Review the output
 
@@ -92,4 +90,3 @@ before engineering effort is committed.
 - If your Business PRD has placeholder/incomplete sections (e.g. "XXX" milestones, blank success metrics), Claude will flag those as gaps — fill in what you can, or let Claude ask about them.
 - For MVPs that update an *existing* dashboard or tool, mention that explicitly — Claude will treat it as additive scope rather than building a v1 from scratch.
 - Ask Claude to state its assumptions inline (labels, default filter states, mock data ranges) so reviewers know what's spec-driven vs. interpreted.
-- You can iterate: after the first prototype, tell Claude what to change ("make the filters default to excluding Standard segment," "split this into two screens") and it'll update the same artifact.
